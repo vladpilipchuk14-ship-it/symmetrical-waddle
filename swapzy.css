@@ -1,0 +1,481 @@
+:root {
+  --color-brand-50: #e6f7f5;
+  --color-brand-100: #cff1ed;
+  --color-brand-200: #9fe3db;
+  --color-brand-300: #6fd5c9;
+  --color-brand-400: #3fc7b7;
+  --color-brand-500: #2ec4b6;
+  --color-brand-600: #25afa3;
+  --color-brand-700: #1f8f86;
+  --color-brand-800: #176f69;
+  --color-brand-900: #0f4f4c;
+
+  --bg-main: #ffffff;
+  --bg-secondary: #f7f9fa;
+  --bg-tertiary: #eef2f3;
+  --bg-hover: #f0fbf9;
+
+  --text-primary: #1f2933;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+  --text-inverse: #ffffff;
+
+  --color-border-light: #e5e7eb;
+  --color-border-medium: #d1d5db;
+  --color-divider: #eceff1;
+
+  --color-success-100: #dcfce7;
+  --color-success-500: #22c55e;
+  --color-success-700: #15803d;
+
+  --color-warning-100: #fef3c7;
+  --color-warning-500: #f59e0b;
+  --color-warning-700: #b45309;
+
+  --color-error-100: #fee2e2;
+  --color-error-500: #ef4444;
+  --color-error-700: #b91c1c;
+
+  --color-info-100: #dbeafe;
+  --color-info-500: #3b82f6;
+  --color-info-700: #1d4ed8;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.12);
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --spacing-2xs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 30px;
+  --spacing-2xl: 40px;
+  --spacing-3xl: 64px;
+
+  --font-xs: 12px;
+  --font-sm: 14px;
+  --font-md: 16px;
+  --font-lg: 18px;
+  --font-xl: 22px;
+  --font-2xl: 28px;
+
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.25s ease-in-out;
+  --transition-slow: 0.4s ease-in-out;
+
+  --font-ui:
+    "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  --font-heading:
+    "Rubik", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 30px;
+  --text-4xl: 36px;
+
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.03em;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  padding-top: 80px;
+  font-family: var(--font-heading);
+  background-color: var(--bg-main);
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 72px;
+  background-color: var(--bg-main);
+  border-bottom: 1px solid var(--color-border-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.navbar-inner {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  padding: 0 var(--spacing-lg);
+}
+
+.swapzy-icon {
+  height: 100px;
+  margin-right: var(--spacing-xl);
+  cursor: pointer;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-left: auto;
+}
+
+.search-input {
+  height: 24px;
+  width: 677px;
+  background-color: var(--bg-hover);
+  border: none;
+  padding: 7px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+.sign-up-login-btn {
+  margin-left: 50px;
+  padding: 7px 12px;
+  border-style: solid;
+  background-color: white;
+  border-color: var(--color-brand-700);
+  border-radius: 8px;
+  color: var(--color-brand-700);
+  cursor: pointer;
+  transition: var(--transition-normal);
+}
+
+.sign-up-login-btn:hover {
+  background-color: var(--color-brand-700);
+  color: white;
+}
+
+.sell-now-btn {
+  margin-left: 10px;
+  padding: 7px 12px;
+  border-style: solid;
+  background-color: var(--color-brand-700);
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  border-color: var(--color-brand-700);
+}
+
+.sell-now-btn:hover {
+  background-color: white;
+  color: var(--color-brand-700);
+  border-color: var(--color-brand-700);
+}
+
+.shop-everyday {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.swap-img {
+  height: 600px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  padding-bottom: 30px;
+}
+
+.swap-img:hover {
+  height: 620px;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--spacing-lg);
+  margin: 0 400px;
+}
+
+/* MEDIA QUIRES */
+
+@media (max-width: 1285px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 50px;
+  }
+}
+
+@media (max-width: 1167px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 50px;
+  }
+
+  .search-input {
+    width: 400px;
+  }
+}
+
+@media (max-width: 924px) {
+  .swap-img {
+    height: 500px;
+  }
+  .swap-img:hover {
+    height: 520px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 50px;
+  }
+}
+
+@media (max-width: 891px) {
+  .swap-img {
+    height: 500px;
+  }
+  .swap-img:hover {
+    height: 520px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 50px;
+  }
+
+  .search-input {
+    width: 200px;
+  }
+}
+
+@media (max-width: 785px) {
+  .swap-img {
+    height: 400px;
+  }
+  .swap-img:hover {
+    height: 420px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 20px;
+  }
+}
+
+@media (max-width: 689px) {
+  .swap-img {
+    height: 400px;
+  }
+  .swap-img:hover {
+    height: 420px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 20px;
+  }
+
+  .search-input {
+    width: 50x;
+  }
+}
+
+@media (max-width: 600px) {
+  .swap-img {
+    height: 300px;
+  }
+  .swap-img:hover {
+    height: 320px;
+  }
+}
+
+@media (max-width: 500px) {
+  .swapzy-icon {
+    margin: 0;
+  }
+
+  .swap-img {
+    height: 300px;
+  }
+  .swap-img:hover {
+    height: 320px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    margin: 0 20px;
+  }
+
+  .sign-up-login-btn {
+    margin-left: 1px;
+  }
+  .search-input {
+    width: 100px;
+  }
+}
+
+.grid-design {
+  min-height: 352.8px;
+  min-width: 235.2px;
+}
+
+.grid-design img {
+  margin-top: 50px;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.grid-design h2 {
+  font-weight: normal;
+  font-size: var(--text-sm);
+}
+
+.grid-design p {
+  font-size: 15px;
+}
+
+.grid-design button {
+  margin-top: 10px;
+  padding: 6px 10px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background-color: var(--color-brand-500);
+  color: var(--text-inverse);
+  cursor: pointer;
+  transition: var(--transition-normal);
+}
+
+.grid-design button:hover {
+  background-color: var(--color-brand-700);
+}
+
+.see-more {
+  display: flex;
+  justify-content: center;
+}
+
+.see-more-btn {
+  margin-top: 150px;
+  margin-bottom: 100px;
+  padding: 7px 12px;
+  border-style: solid;
+  background-color: var(--color-brand-700);
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  border-color: var(--color-brand-700);
+}
+
+.see-more-btn:hover {
+  background-color: white;
+  color: var(--color-brand-700);
+  border-color: var(--color-brand-700);
+}
+
+.swapzy-about-us li a {
+  text-decoration: none;
+  color: black;
+}
+
+.swapzy-about-us li {
+  list-style: none;
+  font-size: 17px;
+  padding: 10px;
+  padding-left: 0;
+}
+
+.swapzy-about-us li:hover {
+  text-decoration: underline;
+}
+
+.swapzy-about-us p {
+  font-size: 25px;
+}
+
+.bottom-about-us {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.swapzy-about-us {
+  justify-content: space-evenly;
+}
+
+.line {
+  width: 1250px;
+  height: 1px;
+  background-color: black;
+  margin-bottom: 100px;
+}
+
+.line-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.google {
+  width: 200px;
+}
+
+.apple {
+  width: 153px;
+  object-fit: contain;
+}
+
+.privacy a {
+  text-decoration: none;
+  color: black;
+  padding-left: 20px;
+}
+
+.privacy-section {
+  margin-top: 20px;
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.second-line .line {
+  margin: 10px;
+}
+
+footer {
+  max-width: 1460px;
+  margin: 0 auto;
+}
+
+.download-it {
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.bottom-about-us h2 {
+  font-weight: normal;
+}
